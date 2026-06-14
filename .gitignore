@@ -1,0 +1,17 @@
+# Ignore all CSV and PKL files by default
+*.csv
+*.pkl
+
+# BUT, whitelist (keep) the specific ones you want to show
+!SavedModels/ARI/
+!SavedModels/ATL/
+!SavedModels/BAL/
+!SavedModels/BUF/
+# (Add other teams here only if you really need them)
+
+# Ignore the rest of the SavedModels folder
+SavedModels/*
+!SavedModels/ARI/
+!SavedModels/ATL/
+!SavedModels/BAL/
+!SavedModels/BUF/
